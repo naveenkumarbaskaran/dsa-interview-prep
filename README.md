@@ -2,10 +2,14 @@
 
 <div align="center">
 
+<img src="assets/banner.svg" alt="DSA Interview Prep Banner" width="100%" />
+
 ![DSA](https://img.shields.io/badge/Data_Structures-0078D4?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Algorithms](https://img.shields.io/badge/Algorithms-00897B?style=for-the-badge&logo=thealgorithms&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![AI Tutor](https://img.shields.io/badge/AI_Tutor-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
+![Stars](https://img.shields.io/github/stars/naveenkumarbaskaran/dsa-interview-prep?style=for-the-badge&color=yellow)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 **150 curated problems · 12 pattern categories · AI-powered practice sessions**
 

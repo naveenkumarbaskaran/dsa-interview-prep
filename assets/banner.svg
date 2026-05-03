@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f2027"/>
+      <stop offset="50%" style="stop-color:#203a43"/>
+      <stop offset="100%" style="stop-color:#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d2ff"/>
+      <stop offset="100%" style="stop-color:#3a7bd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="12" fill="url(#bg)"/>
+  <rect x="0" y="190" width="900" height="10" rx="0 0 12 12" fill="url(#accent)"/>
+  <text x="50" y="75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="800" font-size="42" fill="white">🧠 DSA Interview Prep</text>
+  <text x="50" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="400" font-size="20" fill="#a0d2db">150+ Problems · 12 Patterns · AI-Powered Practice</text>
+  <text x="50" y="155" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="300" font-size="16" fill="#6b9dad">Arrays → Sliding Window → Trees → Graphs → Dynamic Programming → Greedy</text>
+  <text x="750" y="75" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="700" font-size="60" fill="#ffffff22">{ }</text>
+  <circle cx="810" cy="140" r="25" fill="none" stroke="#00d2ff33" stroke-width="2"/>
+  <circle cx="850" cy="120" r="15" fill="none" stroke="#3a7bd533" stroke-width="2"/>
+</svg>
